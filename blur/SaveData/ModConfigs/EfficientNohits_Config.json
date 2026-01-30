@@ -1,0 +1,10 @@
+{
+  "RespawnHP": 1000,
+  "ShowAttemptNumber": true,
+  "ResetMusicOnRespawn": true,
+  "OverrideRespawnTimer": true,
+  "RespawnTimer": 900,
+  "FightStatsAttemptNumber": true,
+  "FightStatsTime": true,
+  "FightStatsBossHealth": true
+}

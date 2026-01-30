@@ -1,0 +1,6 @@
+{
+  "recursionLimit": 999999999,
+  "manaConsumption": 0.0,
+  "oreMultiplier": 1.0,
+  "teleportLoot": true
+}

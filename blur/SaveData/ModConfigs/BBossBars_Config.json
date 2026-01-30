@@ -1,0 +1,43 @@
+{
+  "bossbarSettings": {
+    "extraBarNPCs": [
+      {
+        "Name": "BloodNautilus",
+        "DisplayName": "Dreadnautilus"
+      },
+      {
+        "Name": "DD2EterniaCrystal",
+        "DisplayName": "Eternia Crystal"
+      },
+      {
+        "Mod": "CalamityMod",
+        "Name": "SupremeCalamitas",
+        "DisplayName": "Supreme Witch, Calamitas"
+      }
+    ],
+    "minibossThresh": 10000,
+    "bossPartBars": true
+  },
+  "microbarSettings": {
+    "multibarScaling": 0.0,
+    "healthFlashThreshold": 0
+  },
+  "commonBarSettings": {
+    "healthFlashThreshold": 0
+  },
+  "playerBarSettings": {
+    "healthFlashThreshold": 0,
+    "healthFlashBrightness": 0.4,
+    "manaFlashBrightness": 0.4,
+    "flyFlashBrightness": 0.4,
+    "colorEmptyMana": "127, 38, 153, 255",
+    "colorEmptyFly": "0, 127, 255, 255"
+  },
+  "playerBar2Settings": {
+    "healthFlashBrightness": 0.4,
+    "manaFlashBrightness": 0.4,
+    "healthBgOpacity": 1.0,
+    "colorEmptyMana": "127, 38, 153, 255",
+    "manaBgOpacity": 1.0
+  }
+}
